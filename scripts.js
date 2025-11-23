@@ -28,7 +28,7 @@ for (let i = 0; i < 5; i++) {
   //console.log(r.review.stars)
   const starimage = document.createElement('img')
   console.log(r.rating)
-  i < r.rating ? starimage.src = "../images/star-fill.svg" : starimage.src = "../images/star-unfill.svg"
+  i < r.rating ? starimage.src = "images/star-fill.svg" : starimage.src = "images/star-unfill.svg"
   starimage.className = "w-4 mr-1"
   thestars.appendChild(starimage)
 }
